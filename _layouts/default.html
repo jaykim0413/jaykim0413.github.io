@@ -2,6 +2,7 @@
 layout: compress
 ---
 
+{% if site.moved_to %}{% include moved.html %}{% else %}
 {% include base_path %}
 
 <!doctype html>
@@ -29,3 +30,4 @@ layout: compress
 
   </body>
 </html>
+{% endif %}

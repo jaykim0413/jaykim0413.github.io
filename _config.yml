@@ -14,6 +14,7 @@ title_separator          : "-"
 name                     : &name "Jay Won Kim"
 description              : &description "Hi! I'm Jay, and this website is about me!"
 url                      : https://jaykim0413.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+moved_to                 : https://www.jaywkim.dev # sends every page to the new site (see _includes/moved.html); remove this line to bring the old site back
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jaykim0413/jaykim0413.github.io"
 

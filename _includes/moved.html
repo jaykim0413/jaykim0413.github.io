@@ -1,0 +1,29 @@
+{% comment %}
+  Shown in place of every page while `moved_to` is set in _config.yml.
+  Old addresses with a matching page on the new site go straight to it.
+{% endcomment %}
+{% assign target = "/" %}
+{% if page.url contains "/portfolio/pressure-piano" %}
+  {% assign target = "/projects/pressure-piano" %}
+{% elsif page.url contains "/portfolio" %}
+  {% assign target = "/projects" %}
+{% elsif page.url contains "/publications" %}
+  {% assign target = "/projects/dental-xray-segmentation" %}
+{% elsif page.url contains "/cv" %}
+  {% assign target = "/resume" %}
+{% endif %}
+{% assign target = target | prepend: site.moved_to %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.name }} has moved</title>
+    <link rel="canonical" href="{{ target }}">
+    <meta http-equiv="refresh" content="0; url={{ target }}">
+    <script>location.replace("{{ target }}");</script>
+  </head>
+  <body>
+    <p>This site has moved to <a href="{{ target }}">{{ target | remove: "https://" }}</a>.</p>
+  </body>
+</html>
